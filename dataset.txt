@@ -1,0 +1,4 @@
+Dataset: NBA Stats (sumitrodatta/nba-aba-baa-stats)
+Fonte: https://www.kaggle.com/datasets/sumitrodatta/nba-aba-baa-stats
+Arquivo usado: Player Totals.csv
+Data download: 09/10/2025
